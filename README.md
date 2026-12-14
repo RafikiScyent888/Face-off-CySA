@@ -243,7 +243,7 @@ Open **⚙ Game settings** and pick under **What are we playing?**
 
 | Style | The board | The Lightning Final |
 |---|---|---|
-| **Normal** | The CompTIA CySA+ CS0-003 question bank, as always | Question bank |
+| **Normal** | The CompTIA CySA+ CS0-004 question bank, as always | Question bank |
 | **Acronyms** | Every column is acronyms | Acronyms |
 | **Mixed** | Whole acronym columns sitting among normal ones | Question bank |
 
@@ -309,7 +309,7 @@ which is the source of truth:
 ```
 python3 tools/build-acronyms.py \
   ../cysa-acronyms/data/acronyms.json \
-  acronyms-cysa.js FACEOFF_ACRONYMS "CYSA+" "CompTIA CySA+ CS0-003" cysa
+  acronyms-cysa.js FACEOFF_ACRONYMS "CYSA+" "CompTIA CySA+ CS0-004" cysa
 ```
 
 The last argument names a taxonomy in **`tools/acronym-topics.py`**. This

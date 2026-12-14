@@ -1,6 +1,6 @@
 /* =====================================================================
    FACE-OFF: CYSA+  —  ACRONYM POOL
-   Exam: CompTIA CySA+ CS0-003
+   Exam: CompTIA CySA+ CS0-004
    ---------------------------------------------------------------------
    GENERATED FILE — do not hand-edit.
    Rebuild with:  python3 tools/build-acronyms.py
